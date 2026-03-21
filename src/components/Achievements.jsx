@@ -21,7 +21,7 @@ const Achievements = () => {
                 'Maintained a 30+ day coding streak',
                 'Achieved top 20% global ranking in weekly contests'
             ],
-            link: 'https://leetcode.com/u/PrateekShukla/'
+            link: 'https://leetcode.com/u/_prateek_09/'
         }
     ];
 
